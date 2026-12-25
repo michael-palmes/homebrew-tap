@@ -1,8 +1,8 @@
 class Offsider < Formula
   desc "Inspect and drive iOS and Android simulators, emulators and USB devices"
   homepage "https://offsidercli.com/"
-  url "https://github.com/michael-palmes/offsider/releases/download/v0.19.0/offsider-0.19.0-arm64.tar.gz"
-  sha256 "92e938a9f0d71cfeb1d543df56d7e96c5a47b67067218f3da4df5dfb58a6efb3"
+  url "https://github.com/michael-palmes/offsider/releases/download/v0.20.0/offsider-0.20.0-arm64.tar.gz"
+  sha256 "5ac4fd08b83c82958af6fc4db6517b2314d12a80d879b170818724aa49810db9"
   license "MIT"
 
   livecheck do
